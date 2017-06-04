@@ -42,7 +42,7 @@ The script will receive the following command line arguments:
 | 9        | Info Link       | www.indexer.com/details/123456789                     |
 | 10       | Config          | {"key1": "value1", "key2": "value2"}                  |
 
-Note that info_link will be url encoded.
+Note that Info Link will be url encoded.
 `www.indexer.com%2Fdetails%2F123456789`
 
 #### Postprocessing Finished
