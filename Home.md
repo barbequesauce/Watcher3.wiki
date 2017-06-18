@@ -3,7 +3,9 @@
 These pages are open to edit by the community. Feel free to improve on any documentation. The developers will often create and edit pages, but we are not responsible for all of the information present. Please attempt to troubleshoot any problems before reporting them to the developers.
 
 ## Installation
-Installation instructions can be found in the [readme](https://github.com/nosmokingbandit/watcher3/blob/master/README.md). [Updating Watcher](https://github.com/nosmokingbandit/Watcher3/wiki/Updating)
+Installation instructions can be found in the [readme](https://github.com/nosmokingbandit/watcher3/blob/master/README.md). 
+
+[Updating](https://github.com/nosmokingbandit/Watcher3/wiki/Updating) Watcher.
 
 ## Operations
 * [Hosting Behind a Reverse Proxy](https://github.com/nosmokingbandit/Watcher3/wiki/Hosting-Behind-a-Reverse-Proxy)
