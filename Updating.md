@@ -5,4 +5,4 @@ A manual update can be done with the following commands (after a watcher shutdow
 cd watcher3
 git pull
 ```
-Watcher will perform a database update as needed the next time it is started.
+Watcher will perform a database update as needed the next time it is started. Should a database update take place, a backup copy of your database will be created as `watcher/db/watcher.sqlite.2017-01-01`. 
