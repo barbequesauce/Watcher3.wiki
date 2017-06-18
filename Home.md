@@ -7,7 +7,7 @@ Installation instructions can be found in the [readme](https://github.com/nosmok
 
 [Updating](https://github.com/nosmokingbandit/Watcher3/wiki/Updating) Watcher.
 
-## Operations
+## Operation
 * [Hosting Behind a Reverse Proxy](https://github.com/nosmokingbandit/Watcher3/wiki/Hosting-Behind-a-Reverse-Proxy)
 * [Importing from other applications](https://github.com/nosmokingbandit/Watcher3/wiki/Importing-from-other-applications)
 * [Post Processing](https://github.com/nosmokingbandit/Watcher3/wiki/Post-Processing)
