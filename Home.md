@@ -1,4 +1,4 @@
-![watcher logo](https://raw.githubusercontent.com/nosmokingbandit/Watcher3/blob/master/static/images/logo.png)
+![Watcher logo](https://github.com/nosmokingbandit/Watcher3/blob/master/static/images/logo.png)
 
 These pages are open to edit by the community. Feel free to improve on any documentation. The developers will often create and edit pages, but we are not responsible for all of the information present. Please attempt to troubleshoot any problems before reporting them to the developers.
 
