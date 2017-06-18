@@ -3,16 +3,7 @@
 These pages are open to edit by the community. Feel free to improve on any documentation. The developers will often create and edit pages, but we are not responsible for all of the information present. Please attempt to troubleshoot any problems before reporting them to the developers.
 
 ## Installation
-Installation instructions can be found in the [readme](https://github.com/nosmokingbandit/watcher3/blob/master/README.md).
-
-## Updating
-
-Normally watcher will prompt for updates automatically. It is advised to perform a backup before updating. Should the update function via the web page fail the log can be checked for errors. A manual update can be done with the following commands (after a watcher shutdown):
-```
-cd watcher3
-git pull
-```
-Watcher will perform a database update as needed the next time it is started.
+Installation instructions can be found in the [readme](https://github.com/nosmokingbandit/watcher3/blob/master/README.md). [Updating Watcher](https://github.com/nosmokingbandit/Watcher3/wiki/Updating)
 
 ## Operations
 * [Hosting Behind a Reverse Proxy](https://github.com/nosmokingbandit/Watcher3/wiki/Hosting-Behind-a-Reverse-Proxy)
