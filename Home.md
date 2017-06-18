@@ -19,5 +19,5 @@ Installation instructions can be found in the [readme](https://github.com/nosmok
 * [CSS Themes](https://github.com/nosmokingbandit/Watcher3/wiki/CSS-Themes)
 * [Plugins](https://github.com/nosmokingbandit/Watcher3/wiki/Plugins)
 
-## Supported Download Clients
+### Supported Download Clients
 Watcher currently supports [NZBGet](http://nzbget.net/) and [SABnzbd](https://sabnzbd.org/) for Usenet, and Deluge, Tranmsission, QBittorrent, and rTorrent for Torrents. Feel free to create an Issue to request your download client of choice.
