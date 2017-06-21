@@ -146,7 +146,7 @@ Select from [Trakt's lists](https://trakt.tv/movies/) to automatically add to yo
 # Quality
 Quality settings affect how releases are filtered and scored. Multiple Quality Profiles may be created and applied to any movie.
 
-## Profiles
+### Profiles
 The Default profile is used when adding a movie through a Watchlist or an API request were a quality profile is not specified. This profile cannot be removed, but can be configured the same as additional custom profiles. All additional profiles must have a unique name.
 
 When a movie's Quality Profile is changed the backlog search status is reset and the movie will recieve a full backlog search during the next search schedule. See the Search section of this page for more information.
@@ -195,10 +195,10 @@ Watcher performs a [fuzzy match](https://github.com/seatgeek/fuzzywuzzy) of the 
 ###### Prefer smaller file sizes
 Download size does not affect a release's score. By default, Watcher prefers larger releases when there are multiple releases with identical scores. Enabling this will not affect scoring or filtering, but will sort releases by ascending size.
 
-## Sources
+### Sources
 Specificy an acceptable size-range for each release source. A release that is outside of its source's size range will be ignored. This is particularly useful for filtering out fake releases that are small, or unwanted 3D releases that are large. All sizes are in MegaBytes.
 
-## Aliases
+### Aliases
 Synonyms to use when parsing a source from a release's title. When determining the source media for a release, Watcher references these aliases to find a match. Any match found will assign that source to the release. Submit multiple aliases separated by commas: `bluray,blu-ray,blueray`. All aliases are case-insensitve.
 
 
