@@ -8,6 +8,8 @@ Settings are separated into several categories as found in the `Settings` menu.
 
 * [Server](#server)
 * [Search](#search)
+* [Quality](#quality)
+
 
 ## Server
 Server settings affect the way Watcher interacts with you and the outside world.
@@ -140,4 +142,63 @@ Require a minimum user score (1-10) for movies to be added to your library.
 
 ##### Trakt Lists
 Select from [Trakt's lists](https://trakt.tv/movies/) to automatically add to your library.
+
+## Quality
+Quality settings affect how releases are filtered and scored. Multiple Quality Profiles may be created and applied to any movie.
+
+## Profiles
+The Default profile is used when adding a movie through a Watchlist or an API request were a quality profile is not specified. This profile cannot be removed, but can be configured the same as additional custom profiles. All additional profiles must have a unique name.
+
+When a movie's Quality Profile is changed the backlog search status is reset and the movie will recieve a full backlog search during the next search schedule. See the Search section of this page for more information.
+
+##### Sources
+Enable any sources you find acceptable for the profile. Drag the set priority, with the highest-scoring source at the top of the list.
+
+If a source is not enabled it will be completely ignored.
+
+Scoring is applied starting from the lowest-priority source. The source at the bottom of the list will recive `40` points, the second-to-last will recieve `80` points, and so on. While writing this, 14 sources are available, therefore the top-priority source will recieve `560` points.
+
+##### Filters
+Filters are applied to the release's title. Releases will be ignored or scored based on the Filters settings.
+
+You may provide individual groups or single words. Groups must be expressed as words joined by ampersands: `this&is&a&group`. Single words and group must be separated by commas: `word1,this&is&a&group,word2`. All filters are case-insensitive. The order of words in word groups does not have any effect.
+
+All examples will reference the release name `Night.of.the.Living.Dead.1968.1080P.Blu-Ray.DTS.German.ReleaseGroup`
+
+###### Required Words
+A release's title must include any one of these words or word groups.
+
+Using `DTS&ReleaseGroup,French`, the example will be kept for containing the word group `DTS&ReleaseGroup`.
+
+Using `DTS&OtherReleaseGroup,French`, the example will be removed for not containing any word group or single word.
+
+###### Preferred Words
+A release containing these words or word groups will recieve an additional `10` points per match.
+
+Using `DTS&ReleaseGroup,French`, the example will recieve `10` points for containing the word group `DTS&ReleaseGroup`.
+
+Using `DTS&ReleaseGroup,German`, the example will recieve `20` points for containing the word group `DTS&ReleaseGroup` and word `German`.
+
+###### Ignored Words
+A release containing these words or word groups will be ignored.
+
+Using `DTS&ReleaseGroup,French`, the example will be ignored containing the word group `DTS&ReleaseGroup`.
+
+Using `DTS&OtherReleaseGroup,French`, the example will *not* be removed because it does not contain any word or word group. While it does contain `DTS`, it must also contain `OtherReleaseGroup` to match the word group.
+
+##### Misc
+Miscellanous settings that do not fit elsewhere.
+
+###### Score and filter release titles
+Watcher performs a [fuzzy match](https://github.com/seatgeek/fuzzywuzzy) of the release title to check if it is a close approximation of the movie's title or alternate titles. Disabling this may result in incorrect matches and downloads, but may be neccesary for non-English users.
+
+###### Prefer smaller file sizes
+Download size does not affect a release's score. By default, Watcher prefers larger releases when there are multiple releases with identical scores. Enabling this will not affect scoring or filtering, but will sort releases by ascending size.
+
+## Sources
+Specificy an acceptable size-range for each release source. A release that is outside of its source's size range will be ignored. This is particularly useful for filtering out fake releases that are small, or unwanted 3D releases that are large. All sizes are in MegaBytes.
+
+## Aliases
+Synonyms to use when parsing a source from a release's title. When determining the source media for a release, Watcher references these aliases to find a match. Any match found will assign that source to the release. Submit multiple aliases separated by commas: `bluray,blu-ray,blueray`. All aliases are case-insensitve.
+
 
