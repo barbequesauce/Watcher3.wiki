@@ -1,5 +1,7 @@
 The following is a quick overview of settings available for Watcher.
 
+A config file is automatically generated if a config file is not found in the default directory or a user-supplied external directory.
+
 The default settings file is `watcher/config.cfg`. The config is stored as a JSON object and can be easily modified manually if necessary.
 
 Settings are separated into several categories as found in the `Settings` menu.
@@ -71,4 +73,68 @@ User name and password required by your proxy service. Leave blank if no login i
 Addresses that do not get sent through the proxy service. This may be neccesary for applications such as NZBHydra or Cardigann.
 
 
+
+## Search
+Search settings affect the way Watcher adds movies to your library and finds releases on indexers.
+
+##### Search Immediately
+Perform a search immediately after adding a movie. This bypasses the wait until the next scheduled search.
+
+##### Grab Best Release
+Automatically send the highest-scoring release to your download client. If this is disabled you will be able to pick which release to download by viewing the movie's status on the `library/status` page.
+
+##### PreDB Check
+Check PreDB.me for verified releases before searching indexers. This may help lower the chance of a fake upload or mislabelled release download. May need to be disabled when downloading non-English releases.
+
+
+##### Sync RSS Every [ X ] Minutes
+How often to perform a search for movies. When a movie is first available Watcher performs a backlog search on every indexer. After the back catalog has been searched Watcher will parse the indexer's RSS feed for additional releases.
+
+The default value is `120` minutes and the minimum value is 15 minutes. Keep in mind any restrictions from your indexers when modifying this setting. The Watcher team will not be responsible for account suspension or termination if you abuse your indexers.
+
+
+##### Wait [ X ] Days to Grab
+After releases are found, wait additional days to see if a better-scoring release is found. Set to `0` if you would like releases to be grabbed immediately.
+
+##### Skip Wait if Movie is Older than [ X ] Weeks
+Immediately grab releases for movies older than the specified time, ignoring the previous setting. Uses the Theatrical Release Date. The default value is `26` weeks.
+
+##### Keep Searching [X] Days for Best Release
+After a movie has finished downloading (remember to set up post-processing), search for additional days for a higher-scoring release.
+
+##### Re-Grabbed Releases Must Score [X] Points Higher
+When the previous setting is enabled, new releases must score additional points than the first download to be re-downloaded. Check the Quality section of this page for an overview of the scoring process. The default value is `50` points.
+
+##### Torrents Must Have [X] Seeds
+Any releases with fewer than the specified number of seeds will be ignored. It is suggested to keep this at a fairly low number as new releases tend to be heavily seeded and this will mostly affect older releases. The default value is `1`.
+
+##### Add [X] Points to Freeleech Torrents
+When using a ratio-tracked private indexer through Cardigann or Jackett additional points are added to freeleech torrents. This will only apply extra points to a 100% free download torrent. In addition, a tag is added to any freeleech releases in the movie's info page. The default setting is `10` points.
+
+#### Usenet Server Retention
+Days of retention provided by your Usenet provider. Any NZBs found older than the specified days will be ignored.
+
+### Watchlists
+
+##### Sync IMDB Watchlists Every [X] Minutes
+Frequency in minutes with which to sync IMDB watchlists.
+
+##### IMDB Watchlist URLs
+URLs of IMDB watchlists to sync. Multiple lists may be submitted and must be separated with commas.
+For additional information with Watchlists see the Syncing Watchlists page of the wiki.
+
+##### Sync Popular Movies Every Day At  
+Time of day at which to sync Steven Lu's [Popular Movies](https://github.com/sjlu/popular-movies) list graciously provided for the community.
+
+##### Sync Trakt Lists Every [X] Minutes
+Frequency in minutes with which to sync Trakt lists.
+
+##### Max Movies Per List
+Maximum number of movies to sync per list.
+
+##### Minimum Score
+Require a minimum user score (1-10) for movies to be added to your library. 
+
+##### Trakt Lists
+Select from [Trakt's lists](https://trakt.tv/movies/) to automatically add to your library.
 
