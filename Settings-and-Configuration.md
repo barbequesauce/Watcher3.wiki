@@ -152,7 +152,7 @@ The Default profile is used when adding a movie through a Watchlist or an API re
 When a movie's Quality Profile is changed the backlog search status is reset and the movie will recieve a full backlog search during the next search schedule. See the Search section of this page for more information.
 
 ##### Sources
-Enable any sources you find acceptable for the profile. Drag the set priority, with the highest-scoring source at the top of the list.
+Enable any sources you find acceptable for the profile. Drag to set priority, with the highest-scoring source at the top of the list.
 
 If a source is not enabled it will be completely ignored.
 
