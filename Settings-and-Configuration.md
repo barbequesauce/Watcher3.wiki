@@ -1,6 +1,6 @@
 The following is a quick overview of settings available for Watcher.
 
-A config file is automatically generated if a config file is not found in the default directory or a user-supplied external directory.
+A config file is automatically generated if a config file is not found in the default directory or a user-supplied external directory. Should you wish to reset your config to the default settings, simply delete your `config.cfg` file and restart Watcher.
 
 The default settings file is `watcher/config.cfg`. The config is stored as a JSON object and can be easily modified manually if necessary.
 
