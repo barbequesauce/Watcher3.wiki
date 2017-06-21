@@ -11,7 +11,7 @@ Settings are separated into several categories as found in the `Settings` menu.
 * [Quality](#quality)
 
 
-## Server
+# Server
 Server settings affect the way Watcher interacts with you and the outside world.
 
 ##### Host
@@ -79,7 +79,7 @@ Addresses that do not get sent through the proxy service. This may be neccesary 
 
 
 
-## Search
+# Search
 Search settings affect the way Watcher adds movies to your library and finds releases on indexers.
 
 ##### Search Immediately
@@ -143,7 +143,7 @@ Require a minimum user score (1-10) for movies to be added to your library.
 ##### Trakt Lists
 Select from [Trakt's lists](https://trakt.tv/movies/) to automatically add to your library.
 
-## Quality
+# Quality
 Quality settings affect how releases are filtered and scored. Multiple Quality Profiles may be created and applied to any movie.
 
 ## Profiles
