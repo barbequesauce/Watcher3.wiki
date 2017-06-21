@@ -6,6 +6,9 @@ The default settings file is `watcher/config.cfg`. The config is stored as a JSO
 
 Settings are separated into several categories as found in the `Settings` menu.
 
+[Server](#Server)
+[Search](#Search)
+
 ## Server
 Server settings affect the way Watcher interacts with you and the outside world.
 
