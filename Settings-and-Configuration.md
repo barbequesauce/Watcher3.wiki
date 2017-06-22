@@ -9,7 +9,7 @@ Settings are separated into several categories as found in the `Settings` menu.
 * [Server](#server)
 * [Search](#search)
 * [Quality](#quality)
-
+* [Indexers](#indexers)
 
 # Server
 Server settings affect the way Watcher interacts with you and the outside world.
@@ -202,3 +202,14 @@ Specificy an acceptable size-range for each release source. A release that is ou
 Synonyms to use when parsing a source from a release's title. When determining the source media for a release, Watcher references these aliases to find a match. Any match found will assign that source to the release. Submit multiple aliases separated by commas: `bluray,blu-ray,blueray`. All aliases are case-insensitve.
 
 
+# Indexers
+Indexer settings provide Watcher with providers of nzbs and torrents.
+
+## NewzNab Indexers
+NZB indexers can be entered using the NewzNab api. Enter the full url (including `https://`) and api key to use an indexer with Watcher. Toggle the checkbox to enable/disable any particular indexer, and test your connection before saving settings. Any number of indexers may be entered.
+
+## TorzNab Indexers
+Torrent indexers can be entered using the TorzNab api. Few torrent indexers provide a TorzNab interface, so an proxy application such as Cardigann or Jackett is suggested. Enter the full url (including `https://`) and api key to use an indexer with Watcher. Toggle the checkbox to enable/disable any particular indexer, and test your connection before saving settings. Any number of indexers may be entered.
+
+## Torrent Indexers
+Several pre-configured torrent indexers are included with Watcher. To enable, simply enable their checkbox and save your settings.
