@@ -12,6 +12,7 @@ Settings are separated into several categories as found in the `Settings` menu.
 * [Indexers](#indexers)
 * [Downloader](#downloader)
 * [Post Processing](#postprocessing)
+* [Plugins](#plugins)
 
 # Server
 Server settings affect the way Watcher interacts with you and the outside world.
@@ -291,4 +292,20 @@ Directory to move recycled file to. Enter an *absolute* file path. If a file exi
 Remote mapping allows Watcher to resolve file paths from a different device. See the Remote Mapping page of this wiki for a thorough explaination.
 
 Enter *absolute* file paths in both fields.
+
+# Plugins
+Plugins allows Watcher to execute additional scripts with certain events.
+
+See the Plugins page of this wiki for a complete explaination.
+
+Plugins may be enabled/disabled as you see fit. Set the order of execution by dragging and dropping plugins. Certain plugins may require additional information -- click the Settings cog to open a settings dialog for the plugin.
+
+#### Added
+These plugins are executed when a movie is added to the library.
+
+#### Snatched
+These plugins are executed when a release is submitted to your download client.
+
+#### Finished
+These plugins are executed when postprocessing has completed.
 
