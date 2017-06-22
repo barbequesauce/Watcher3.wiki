@@ -11,6 +11,7 @@ Settings are separated into several categories as found in the `Settings` menu.
 * [Quality](#quality)
 * [Indexers](#indexers)
 * [Downloader](#downloader)
+* [Post Processing](#postprocessing)
 
 # Server
 Server settings affect the way Watcher interacts with you and the outside world.
@@ -227,3 +228,67 @@ When using Sabnzbd, the full-access api key is required.
 
 ## Torrent
 When writing this page, Deluge (Daemon), Deluge (Web UI), rTorrent, ruTorrent (via http-rpc plugin), Transmission, and QBittorrent are available torrent download clients. Select your preferred client and complete the provided form. Test your connection before saving settings.
+
+# Postprocessing
+Postprocessing allows Watcher to process movie files after a download has completed or failed.
+
+#### Delete Failed Downloads
+Removes remaining files from a failed download.
+
+#### Rename Movies
+Enable to rename movie files. Enter a renaming pattern to apply to movies. Any invalid characters `["*?<>|]` will be ignored.
+
+Example:
+`{title} ({year}) - {videocodec} {audiocodec}` becomes
+`Night of the Living Dead (1968) - x264 DTS`
+
+#### Use Periods For Spaces
+Replaces all spaces in the renamed file with periods.
+`Night of the Living Dead (1968)` becomes `Night.of.the.Living.Dead.(1968)`
+
+#### Move Movies
+Enable to relocate movie files. Enter an *absolute* file path to apply to movies. Any invalid characters `["*?<>|]` will be ignored.
+
+`/home/rick_sanchez/movies/{title} ({year})/` becomes
+`/home/rick_sanchez/movies/Night of the Living Dead (1968)/`
+
+If directories do not exist they will be created. Confirm that the user running Watcher has write permission to required directories before enabling.
+
+#### Move Additional File Types
+File extensions that will be renamed and moved along with the movie file.
+All files will be renamed with the `Rename Movies` settings.
+
+Example:
+`/home/rick_sanchez/downloads/Watcher/Night of the Living Dead/subs.srt` becomes
+`/home/rick_sanchez/movies/Night of the Living Dead (1968)/Night of the Living Dead (1968) - x264 DTS.srt`
+
+Separate multiple file extensions with commas. Do not include a leading `.` with the extension.
+
+#### Create Hardlinks
+Create a hardlink to facilitate torrent seeding.
+Hardlinks *must* exist on the same disk/partition.
+
+#### Clean Up Download Dir
+Delete remaining files after all have been renamed and moved.
+
+#### Replace Illegal Characters With [ X ]
+By default, Watcher will ignore all invalid characters `["*?<>|]`. You may instead choose to substitute a valid character.
+
+Example:
+`Night of the Living Dead <1968> [x264 DTS].mkv` becomes
+`Night of the Living Dead X1968X Xx264 DTSX.mkv`
+
+#### Clean Up Target Dir
+When redownloading a movie, remove all associated files in the target directory. This is neccesary to remove subtitles, allowing new subtitles to be downloaded by your media center application.
+
+#### Use Recycle Bin Folder
+Move replaced file when redownloading rather than delete.
+
+#### Recycle Bin Directory
+Directory to move recycled file to. Enter an *absolute* file path. If a file exists in the Recycle Bin Directory with the same name as a file being recycled, the old file will be overwritten.
+
+## Remote Mapping
+Remote mapping allows Watcher to resolve file paths from a different device. See the Remote Mapping page of this wiki for a thorough explaination.
+
+Enter *absolute* file paths in both fields.
+
