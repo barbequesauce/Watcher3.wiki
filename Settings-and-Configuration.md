@@ -10,6 +10,7 @@ Settings are separated into several categories as found in the `Settings` menu.
 * [Search](#search)
 * [Quality](#quality)
 * [Indexers](#indexers)
+* [Downloader](#downloader)
 
 # Server
 Server settings affect the way Watcher interacts with you and the outside world.
@@ -213,3 +214,16 @@ Torrent indexers can be entered using the TorzNab api. Few torrent indexers prov
 
 ## Torrent Indexers
 Several pre-configured torrent indexers are included with Watcher. To enable, simply enable their checkbox and save your settings.
+
+# Downloader
+Downloader settings provider Watcher with a download client to which to send NZBs or torrents.
+
+Indexers will only be searched for releases if a compatible download client is enabled.
+
+## Usenet
+When writing this page, NZBGet and Sabnzbd are available usenet download clients. Select your preferred client and complete the provided form. Test your connection before saving settings.
+
+When using Sabnzbd, the full-access api key is required.
+
+## Torrent
+When writing this page, Deluge (Daemon), Deluge (Web UI), rTorrent, ruTorrent (via http-rpc plugin), Transmission, and QBittorrent are available torrent download clients. Select your preferred client and complete the provided form. Test your connection before saving settings.
