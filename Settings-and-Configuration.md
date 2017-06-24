@@ -109,7 +109,6 @@ Immediately grab releases for movies older than the specified time, ignoring the
 
 ##### Keep Searching [X] Days for Best Release
 After a movie has finished downloading (remember to set up post-processing), search for additional days for a higher-scoring release.
-Watcher will *always* check your indexer's rss feed for new releases, this setting enabled the downloading of newer, better scoring releases.
 
 ##### Re-Grabbed Releases Must Score [X] Points Higher
 When the previous setting is enabled, new releases must score additional points than the first download to be re-downloaded. Check the Quality section of this page for an overview of the scoring process. The default value is `50` points.
