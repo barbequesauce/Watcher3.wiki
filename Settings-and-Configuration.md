@@ -264,6 +264,7 @@ The options are as follows:
 * `Symbolic Link` : Move the movie file to the destination folder and create a symbolic link in the original directory.
 
 Notes:
+
 Hardlinks *must* exist on the same disk partition as the original file.
 
 Symbolic Links can be made across partitions. However, they are not directly available for Windows users. Windows requires specific user permission to create symbolic links. [This post on superuser.com](https://superuser.com/questions/104845/permission-to-make-symbolic-links-in-windows-7) explains how to enable SeSymbolicLink for a given user. Should you choose to enable this you must edit your configuration file manually to enable symbolic links. Under the `Postprocessing` section find the key `movermethod` and assign the value `symboliclink`. You must then restart Watcher.
