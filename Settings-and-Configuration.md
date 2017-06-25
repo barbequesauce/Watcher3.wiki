@@ -255,6 +255,20 @@ Enable to relocate movie files. Enter an *absolute* file path to apply to movies
 
 If directories do not exist they will be created. Confirm that the user running Watcher has write permission to required directories before enabling.
 
+#### Move Method
+Enable Watcher to create hard or symbolic links when moving the movie file.
+The options are as follows:
+
+* `Move` : Simply move the movie file to the destination directory.
+* `Hardlink` : Create a hardlink for the movie file in the destination directory.
+* `Symbolic Link` : Move the movie file to the destination folder and create a symbolic link in the original directory.
+
+Notes:
+Hardlinks *must* exist on the same disk partition as the original file.
+
+Symbolic Links can be made across partitions. However, they are not directly available for Windows users. Windows requires specific user permission to create symbolic links. [This post on superuser.com](https://superuser.com/questions/104845/permission-to-make-symbolic-links-in-windows-7) explains how to enable SeSymbolicLink for a given user. Should you choose to enable this you must edit your configuration file manually to enable symbolic links. Under the `Postprocessing` section find the key `movermethod` and assign the value `symboliclink`. You must then restart Watcher.
+
+
 #### Move Additional File Types
 File extensions that will be renamed and moved along with the movie file.
 All files will be renamed with the `Rename Movies` settings.
@@ -264,10 +278,6 @@ Example:
 `/home/rick_sanchez/movies/Night of the Living Dead (1968)/Night of the Living Dead (1968) - x264 DTS.srt`
 
 Separate multiple file extensions with commas. Do not include a leading `.` with the extension.
-
-#### Create Hardlinks
-Create a hardlink to facilitate torrent seeding.
-Hardlinks *must* exist on the same disk/partition.
 
 #### Clean Up Download Dir
 Delete remaining files after all have been renamed and moved.
