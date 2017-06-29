@@ -263,6 +263,8 @@ The options are as follows:
 * `Hardlink` : Create a hardlink for the movie file in the destination directory.
 * `Symbolic Link` : Move the movie file to the destination folder and create a symbolic link in the original directory.
 
+Using either `Hardlink` or `Symbolic Link` will prevent Watcher from cleaning up the download directory if `Clean Up Download Dir` is enabled.
+
 Notes:
 
 Hardlinks *must* exist on the same disk partition as the original file.
