@@ -124,24 +124,59 @@ INFO 2017-01-28 15:49:04,082 core.plugins.execute: my_broken_plugin.py - Executi
 ```
 
 #### Config
-User-editable configs can be provided with any plugin. Place a `.conf` file in the plugin directory with the same name as your plugin file. So `my_plugin.py` would use the config `my_plugin.conf`.
 
-Config files must include only a plain-text JSON object.
+**Important Note**
+As of commit 46f8898d1462c89a18cd55b0a28122e9bd3120e1, config file construction has been changed. The instruction listed below is applicable to the newest version of the plugin interface. Any legacy plugin configuration files will be automatically converted when the user saves their config, but all fields will be represented as strings until changed in the config json.
+
+User-editable configs can be provided with any plugin. Place a `.conf` file in the plugin directory with the same name as your plugin file. So `my_plugin.py` would use the config `my_plugin.conf`. Watcher will automatically find config files and allow users to edit via the Web UI at `watcher/settings/plugins`.
+
+Config files must include only a plain-text JSON object. The first key:value pair should be `"Config Version": 2` to indicate that this is not a legacy config file. Config entities are nested JSON objects as follows:
 
 ```
 {
-  "host": "localhost", 
-  "port": "9090", 
-  "name": "Watcher"
+  "Config Version": 2,
+  "url": {
+    "display": 0,
+    "type": "string",
+    "label": "Server URL",
+    "helptext": "Remote Server URL",
+    "value": "http://localhost"
+  },
+  "port": {
+    "display": 1,
+    "type": "int",
+    "label": "Port",
+    "helptext": "Remote Server Port",
+    "max": "",
+    "min": 0,
+    "value": 2113
+  },
+  "option": {
+    "display": 2,
+    "type": "bool",
+    "label": "Enable Option",
+    "helptext": "",
+    "value": false
+  }
 }
 ```
+The config file will be condensed and passed to the plugin as the final argument, formatted as follows:
+```
+{
+    "url": "http://localhost",
+    "port": 2113,
+    "option": False
+}
+```
+The config will then be passed to the plugin as the final argument. The dictionary will be JSON-encoded and must be decoded in order to allow access in the plugin script. See the example script for clarification. Version 2 config files will pass values as their specified `type`, unlike version 1 config files that pass all values as strings.
 
-The user will be able to modify any of these values in Settings > Plugins.
-
-The config will then be passed to the plugin as the final argument. All key:value pairs in the config will be represented as string, regardless of content. It is the responsibility of the plugin author to parse integers or split lists according to their needs.
-
-Since the JSON object must be passed to the script as a string you will need to load it in your script. Once loaded you can treat it as a normal python dictionary. Check the example section for clarification.
-
+Config options have several key:val pairs:
+`type` (str) Required. The data type of the option. Must be one of `string`, `int`, or `bool`.
+`display` (int) Optional. Order in which to show options in the WebUI. This is not requied but recommended for consistency.
+`label` (str) Optional. Label to show in the WebUI. `bool` types will display this adjacent to the checkbox.
+`helptext` (str) Optional. Tooltip text to show when field is hovered over.
+`value` (str/int/bool): Optional. Type must match `type`. Can be filled to provide a default value to the user.
+`min` & `max` (int): Optional. Applies only to `int` types. Restrict range of input.
 
 #### Example
 
