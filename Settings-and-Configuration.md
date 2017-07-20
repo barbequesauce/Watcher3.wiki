@@ -32,7 +32,21 @@ Key required for access from other applications. This key is used for post-proce
 ##### Keep [ X ] Days of Logs
 How many days of log files to keep. Watcher rotates the log file every day and this setting allows several days worth of log files to accumulate before being removed. The default value is `3` days.
 
-##### Verify SSL Certificates
+
+
+### Security
+
+##### Password Protect Web UI
+Require a username and password to access the Web UI. Enabling this is critical when hosting behind a reverse-proxy with DDNS.
+
+##### User & Password
+Username and password to require when logging in. This can be as simple or complicated as you would like, but keep in mind good password practices.
+
+##### SSL Cert & Key
+Path to a SSL certificate and key file. Enables the Watcher server to host via HTTPS. When a cert and key are provided the server will *only* server through https and must be accessed through `https://address:port`.
+Combining this with port-forwarding through your router allows remote access to Watcher without a reverse proxy.
+
+##### Verify Remote SSL Certificates
 Check for SSL cert validity when making http requests. This may need to be disabled when connecting to an indexer consolidator such as NZBHydra over HTTPS or if your device does not have a working SSL module (ie certain QNap models). It is suggested to leave this `enabled` unless disabling is neccesary.
 
 ### Interface
@@ -42,12 +56,6 @@ The CSS theme to use for the Web UI.
 
 ##### Open Browser
 Opens the default browser when starting Watcher and displays the Web UI.
-
-##### Password Protect Web UI
-Require a username and password to access the Web UI. Enabling this is critical when hosting behind a reverse-proxy with DDNS.
-
-##### User & Password
-Username and password to require when logging in. This can be as simple or complicated as you would like, but keep in mind good password practices.
 
 ### Updates
 
