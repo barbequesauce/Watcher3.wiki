@@ -348,14 +348,14 @@ Time in *minutes* to wait between directory scans.
 When enabled, only files added since the last scan will be processed. This should remain disabled unless you have `Move Movies` disabled under `Postprocessing`. 
 
 ## Remote Mapping
-Remote mapping allows Watcher to resolve file paths from a different device. See the Remote Mapping page of this wiki for a thorough explaination.
+Remote mapping allows Watcher to resolve file paths from a different device. See the Remote Mapping page of this wiki for a thorough explanation.
 
 Enter *absolute* file paths in both fields.
 
 # Plugins
 Plugins allows Watcher to execute additional scripts with certain events.
 
-See the Plugins page of this wiki for a complete explaination.
+See the Plugins page of this wiki for a complete explanation.
 
 Plugins may be enabled/disabled as you see fit. Set the order of execution by dragging and dropping plugins. Certain plugins may require additional information -- click the Settings cog to open a settings dialog for the plugin.
 
