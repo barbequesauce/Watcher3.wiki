@@ -309,6 +309,44 @@ Move replaced file when redownloading rather than delete.
 #### Recycle Bin Directory
 Directory to move recycled file to. Enter an *absolute* file path. If a file exists in the Recycle Bin Directory with the same name as a file being recycled, the old file will be overwritten.
 
+## Directory Scanner
+Watcher can periodically scan a directory for movies to process. Movies will be processed the same as any post-processing request, including renaming, moving, recycling, etc.
+
+The scanner will find both movie files and folders. Each file or subdirectory is treated as a single movie.
+
+This is a **good** directory structure:
+```
+|directory_to_scan/
+|   |-Movie_File.mkv
+|   |-Movie_File_2.mkv
+|   |-Movie_Directory/
+|       |-Movie_File.mkv
+|   |-Movie_Directory_2/
+|       |-Movie_File.mkv
+```
+
+This is a **bad** directory structure:
+```
+|directory_to_scan/
+|   |-Movie_File.mkv
+|   |-Movie_File_2.mkv
+|   |-Movie_Directory/
+|       |-Movie_File.mkv
+|       |-Movie_File_2.mkv
+```
+
+#### Enable Scanner
+Turns the scanner on and allows Watcher to find movies to process.
+
+#### Scan Directory
+Absolute path to the directory to be scanned. This directory does not need to exist, but errors will be found in your log if it does not.
+
+#### Scan Frequency
+Time in *minutes* to wait between directory scans.
+
+#### Only Process New Files
+When enabled, only files added since the last scan will be processed. This should remain disabled unless you have `Move Movies` disabled under `Postprocessing`. 
+
 ## Remote Mapping
 Remote mapping allows Watcher to resolve file paths from a different device. See the Remote Mapping page of this wiki for a thorough explaination.
 
