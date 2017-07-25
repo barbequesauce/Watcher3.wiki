@@ -1,4 +1,4 @@
-'''
+```
 version: '3'
 services:
   watcher:
@@ -16,4 +16,4 @@ services:
       - PGID=1002
       - PUID=1001
       - TZ=Europe/London
-'''
+```
