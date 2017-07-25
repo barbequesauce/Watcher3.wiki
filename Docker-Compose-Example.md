@@ -42,7 +42,7 @@ services:
       - "80:80"
       - "443:443"
     depends_on:
-      - "plex"
+      - "watcher"
     volumes:
       - /app/nginx/data/conf.d:/etc/nginx/conf.d
       - /app/nginx/data/vhost.d:/etc/nginx/vhost.d
