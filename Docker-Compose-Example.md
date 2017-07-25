@@ -23,7 +23,11 @@ services:
 
 
 ## Watcher with nginx reverse proxy and letsencrypt
-You will need to create a docker bridge network called proxy-tier.
+ - You will need to create a docker bridge network called proxy-tier.
+ - You will need to adjust the volumes paths to point to your local paths instead of the examples
+ - Download the nginx.tmpl for use by docker-gen 
+    curl -o nginx.tmpl https://raw.githubusercontent.com/jwilder/docker-gen/master/templates/nginx.tmpl
+
 
 ```
 version: '3'
