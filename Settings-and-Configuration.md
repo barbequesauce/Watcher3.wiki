@@ -68,6 +68,10 @@ Hours between update checks. The minimum allowed interval is 4 hours, but 24 hou
 ##### Install Updates
 Automatically install updates when found. If disabled a notification will be displayed in the Web UI.
 
+##### Git Binary Path
+Absolute path to `git` binary. Only necessary if you have installed via git and the command `git` cannot be resolved by your OS.
+
+
 ### Proxy
 
 ##### Enable Proxy
