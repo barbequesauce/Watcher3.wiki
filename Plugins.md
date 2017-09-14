@@ -54,15 +54,16 @@ The script will receive the following command line arguments:
 |----------|-----------------|----------------------------------------------|
 | 0        | Script          | /opt/watcher/plugins/added/finished_movie.py |
 | 1        | Title           | Night of the Living Dead                     |
-| 2        | IMDB ID         | tt0063350                                    |
-| 3        | Resolution      | 1080P                                        |
-| 4        | Rated           | PG-13                                        |
-| 5        | Original File   | /home/user/downloads/movie.mkv               |
-| 6        | New File        | /home/user/movies/movie.mkv                  |
-| 7        | Download ID     | 123456789                                    |
-| 8        | Finished Date   | 2017-01-01                                   |
-| 9        | Quality Profile | Bluray-1080P only                            |
-| 10       | Config          | {"key1": "value1", "key2": "value2"}         |
+| 2        | Year            | 1968                                         |
+| 3        | IMDB ID         | tt0063350                                    |
+| 4        | Resolution      | 1080P                                        |
+| 5        | Rated           | PG-13                                        |
+| 6        | Original File   | /home/user/downloads/movie.mkv               |
+| 7        | New File        | /home/user/movies/movie.mkv                  |
+| 8        | Download ID     | 123456789                                    |
+| 9        | Finished Date   | 2017-01-01                                   |
+| 10       | Quality Profile | Bluray-1080P only                            |
+| 11       | Config          | {"key1": "value1", "key2": "value2"}         |
 
 
 
