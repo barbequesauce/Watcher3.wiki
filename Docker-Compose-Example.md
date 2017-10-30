@@ -11,8 +11,8 @@ services:
     ports:
       - "9090:9090"
     volumes:
-      - /app/watcher:/config
-      - /app/watcher/posters:/app/watcher/static/images/posters
+      - /app/watcher/config:/config
+      - /app/watcher/userdata:/app/watcher/userdata
       - /data/downloads:/data/downloads
       - /data/media/movies:/data/media/movies
     environment:
@@ -83,8 +83,8 @@ services:
     ports:
       - "9090:9090"
     volumes:
-      - /app/watcher:/config
-      - /app/watcher/posters:/app/watcher/static/images/posters
+      - /app/watcher/config:/config
+      - /app/watcher/userdata:/app/watcher/userdata
       - /data/downloads:/data/downloads
       - /data/media/movies:/data/media/movies
     environment:
