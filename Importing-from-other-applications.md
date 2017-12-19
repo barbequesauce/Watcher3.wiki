@@ -16,7 +16,7 @@ Install ExportTools according to the ExportTools [Wiki](https://github.com/ukdto
 In Watcher, upload this `.CSV` file and follow the on-screen instructions. Multiple libraries may be imported -- duplicate movies will be ignored.
 
 ## Local Directory
-Watcher can import a local directory of movies as well. The key to a successful scan is properly named files. Each filename should have at least the `Title` and `Year` of the movie. If your movies and in sub-folders make sure `scan recursively` is checked.
+Watcher can import a local directory of movies as well. The key to a successful scan is properly named files. Each filename should have at least the `Title` and `Year` of the movie. If your movies are in sub-folders make sure `scan recursively` is checked.
 
 Watcher will then scan the directory for media files and display a report. During this process, Watcher will read the header of the movie files to determine data such as audio and video codecs, resolution, and size. Keep this in mind if you are unable to rapidly read a large number of files in a short amount of time (ie Google Drive hosting).
 
