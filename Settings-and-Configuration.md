@@ -194,6 +194,8 @@ Using `DTS&ReleaseGroup,French`, the example will recieve `10` points for contai
 
 Using `DTS&ReleaseGroup,German`, the example will recieve `20` points for containing the word group `DTS&ReleaseGroup` and word `German`.
 
+Adding a word multiple times will allow for multiple score increases. For example, using `dts,dts,dts` will add an additional `30` points to the release. This can be used to make certain `Preferred Words` worth more than others.
+
 ###### Ignored Words
 A release containing these words or word groups will be ignored.
 
