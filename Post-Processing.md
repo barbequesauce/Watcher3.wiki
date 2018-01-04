@@ -181,7 +181,6 @@ A typical response is as follows:
     "guid": "0123456789ABCDEF",
     "imdbid": "tt0100258",
     "mode": "complete",
-    "movie_file": "/Movies/Night of the Living Dead/Night of the Living Dead 1990 BluRay-1080P DD5.1.mkv",
     "name": "Night of the Living Dead",
     "original_file": "/Downloads/Watcher/Night of the Living Dead/Night of the Living Dead 1080P DD5.1.mkv",
     "path": "/Downloads/Watcher/Night of the Living Dead/",
