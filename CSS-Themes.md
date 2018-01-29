@@ -6,13 +6,13 @@ Watcher uses a simple CSS theme file that is based on a modified bootstrap CSS. 
 
 ## Creation
 
-Creating a Watcher theme is easy. Navigate to `watcher/static/css/themes` and make a copy of `Default.less`. Rename this copy to the name of your theme.
+Creating a Watcher theme is easy. Watcher uses Bootstrap 4, which is in turn built using SASS. Compiling Bootstrap will result in a `bootstrap.css` file which can be used as-is, though it may be somewhat boring.
 
-Edit the first line of the new LESS file you created and change `out: Default.css` to reflect your theme's name (ie `out: MrBlueSky.css`).
+I've included variable sheets along with Watcher's default themes. These sheets contain a handful of variables that make theme creation a little easier to jump into. Make a copy of a theme's `scss` and copy it to the Bootstrap scss folder you downloaded earlier. Edit `bootstrap.scss` and add the line `@import "YOURTHEMENAME";` at the top.
 
-Modify any values you see fit. Any style overrides may be placed at the bottom of your theme file to be included.
+Modify any styles you see fit and compile the SCSS into CSS. Copy the resulting file to your `themes` directory and you will be able to select it in Watcher.
 
-Compile the LESS into CSS and you'll see your theme in Watcher. Don't forget to submit your theme via Pull Request or post on Reddit to share with everyone!
+Don't forget to submit your theme via Pull Request or post on Reddit to share with everyone!
 
 
 ## Integration
