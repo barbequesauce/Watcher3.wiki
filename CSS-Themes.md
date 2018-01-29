@@ -17,7 +17,7 @@ Don't forget to submit your theme via Pull Request or post on Reddit to share wi
 
 ## Integration
 
-The applied theme's CSS file contains 99% of Watcher's layout and style. Each page has its own separate CSS for neccesary exceptions to standard styles and integration of non-bootstrap-based elements. The page-specific stylesheets should not be modified and all styles for a custom theme can be appended to the bottom of the theme's LESS file.
+The applied theme's CSS file contains 99% of Watcher's layout and style. Each page has its own separate CSS for neccesary exceptions to standard styles and integration of non-bootstrap-based elements. The page-specific stylesheets should not be modified and all styles for a custom theme can be appended to the bottom of the theme's individual file.
 
 Watcher is designed this way so that the main theme file can load from the browser's cache while only several kb of specific styles are loaded separately for each page.
 
