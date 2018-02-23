@@ -223,4 +223,6 @@ A typical response is as follows:
 ```
 response['status'] be 'finished' if all tasks complete successfully or 'incomplete' should any task fail.
 
+While the WebUI displays the most common choices for file name or path formatting, any key in this JSON object may be used. For example, renaming the movie to `{plot} {year}` will set the name of the movie to its entire plot followed byt the year. This may cause adverse side-effects due to special characters, so caution is advised.
+
 Several other fields may be blank contingent on Watcher's ability to parse the metadata from the information given. 
