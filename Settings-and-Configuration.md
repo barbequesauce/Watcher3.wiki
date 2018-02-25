@@ -269,6 +269,8 @@ Enable to relocate movie files. Enter an *absolute* file path to apply to movies
 
 If directories do not exist they will be created. Confirm that the user running Watcher has write permission to required directories before enabling.
 
+The WebUI will suggest the most popular tags for formatting movie names and file paths, but many more may be available. See the PostProcessing page of this wiki for a complete list.
+
 #### Move Method
 Enable Watcher to create hard or symbolic links when moving the movie file.
 The options are as follows:
