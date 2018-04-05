@@ -12,6 +12,7 @@ Depending on your operating system and environment you may need to change the pe
 * [Transmission](#transmission)
 * [QBittorrent](#qbittorrent)
 * [rTorrent](#rtorrent)
+* [Synology DownloadStation](#downloadstation)
 
 
 ## NZBGet
