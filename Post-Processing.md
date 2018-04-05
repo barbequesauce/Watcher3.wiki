@@ -1,11 +1,5 @@
 Watcher supplies a method to post-process completed or failed downloads for all supported download clients.
 
-## Scripts
-
-In `watcher/post scripts` you will find a python script with the name of your downloader. Copy this to the appropriate scripts directory for your downloader, and rename to watcher.py if you wish.
-
-Depending on your operating system and environment you may need to change the permissions on the script to allow execution.
-
 * [NzbGet](#nzbget)
 * [SabNzbd](#sabnzbd)
 * [Deluge](#deluge)
@@ -14,6 +8,11 @@ Depending on your operating system and environment you may need to change the pe
 * [rTorrent](#rtorrent)
 * [Synology DownloadStation](#downloadstation)
 
+## Scripts
+
+In `watcher/post scripts` you will find a python script with the name of your downloader. Copy this to the appropriate scripts directory for your downloader, and rename to watcher.py if you wish.
+
+Depending on your operating system and environment you may need to change the permissions on the script to allow execution.
 
 ## NZBGet
 Open NZBGet and set up a new category in Settings. The category name *must* match the category set up in Watcher's downloader settings.
