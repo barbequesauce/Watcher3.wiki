@@ -6,12 +6,12 @@ In `watcher/post scripts` you will find a python script with the name of your do
 
 Depending on your operating system and environment you may need to change the permissions on the script to allow execution.
 
-* [NzbGet](#NZBGet)
-* [SabNzbd](#Sabnzbd)
-* [Deluge](#Deluge)
-* [Transmission](#Transmission)
-* [QBittorrent](#QBittorrent)
-* [rTorrent](#rTorrent)
+* [NzbGet](#nzbget)
+* [SabNzbd](#sabnzbd)
+* [Deluge](#deluge)
+* [Transmission](#transmission)
+* [QBittorrent](#qbittorrent)
+* [rTorrent](#rtorrent)
 
 
 ## NZBGet
