@@ -6,6 +6,14 @@ In `watcher/post scripts` you will find a python script with the name of your do
 
 Depending on your operating system and environment you may need to change the permissions on the script to allow execution.
 
+* [NzbGet](#NZBGet)
+* [SabNzbd](#Sabnzbd)
+* [Deluge](#Deluge)
+* [Transmission](#Transmission)
+* [QBittorrent](#QBittorrent)
+* [rTorrent](#rTorrent)
+
+
 ## NZBGet
 Open NZBGet and set up a new category in Settings. The category name *must* match the category set up in Watcher's downloader settings.
 
