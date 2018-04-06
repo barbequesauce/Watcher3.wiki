@@ -141,6 +141,36 @@ Change `/PATH/TO/RTORRENT.PY` to the absolute path of the rTorrent post-processi
 
 Save the file and restart rTorrent.
 
+## DownloadStation
+
+Due to how directories are managed, DownloadStation requires a bit of extra help to facilitate postprocessing.
+
+#### Torrents
+Copy `post-scripts/downloadstation.py` to your NAS, and remember its location.
+
+Log in to your NAS using SSH.
+
+Enter `ls /usr/syno/etc/packages/DownloadStation/download`. This will show a list of files. If `settings.json` does not exist and you haven't downloaded any torrents yet you may need to start a torrent to create this file.
+
+Once you can confirm that `settings.json` exists we need to stop DownloadStation from overwriting it.
+
+Enter `vi /var/packages/DownloadStation/scripts/start-stop-status` to edit DownloadStation's start-stop script.
+
+Find the line `rm ${PACKAGE_DIR}/etc/download/settings.json` and comment it out by adding a `#` so it reads `# rm ${PACKAGE_DIR}/etc/download/settings.json`
+
+Using PackageCenter, stop DownloadStation.
+
+Edit DownloadStation's setting with `vi /usr/syno/etc/packages/DownloadStation/download/settings.json`
+
+Change the following lines:
+`"script-torrent-done-enabled": true, `
+`"script-torrent-done-filename": "/path/to/downloadstation.py"`
+
+You may now start DownloadStation through PackageCenter and end your SSH session.
+
+Edit `downloadstation.py`. Enter your Watcher address and api key. For `destination` use the absolute path of the download directory you chose in your Watcher Downloader settings. This will generally begin with a volume name such as `/volume1/`
+`delay` will cause the script to wait before executing. This is neccesary because DownloadStation starts the postprocessing script before it moves the download to the download directory. This can be increased if neccesary.
+
 ## Creating a Post-Processing request
 
 If you need to send a post-processing request manually, or through another script, the process if fairly straightforward.
