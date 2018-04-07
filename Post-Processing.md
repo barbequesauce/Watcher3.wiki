@@ -143,9 +143,12 @@ Save the file and restart rTorrent.
 
 ## DownloadStation
 
-Due to how Synology and DownloadStation manage directories a bit of extra help is required to facilitate postprocessing.
+#### Usenet
+Currently (4/7/2018), DownloadStation does not have the ability to call scripts when Usenet downloads complete.
 
 #### Torrents
+Due to how Synology and DownloadStation manage directories a bit of extra help is required to facilitate postprocessing.
+
 Copy `post-scripts/downloadstation.py` to your NAS, and remember its location.
 
 Log in to your NAS using SSH.
