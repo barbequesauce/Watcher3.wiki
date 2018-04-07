@@ -143,7 +143,7 @@ Save the file and restart rTorrent.
 
 ## DownloadStation
 
-Due to how directories are managed, DownloadStation requires a bit of extra help to facilitate postprocessing.
+Due to how Synology and DownloadStation manage directories a bit of extra help is required to facilitate postprocessing.
 
 #### Torrents
 Copy `post-scripts/downloadstation.py` to your NAS, and remember its location.
