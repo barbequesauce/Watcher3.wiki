@@ -7,7 +7,7 @@ Watcher supplies a method to post-process completed or failed downloads for all 
 * [QBittorrent](#qbittorrent)
 * [rTorrent](#rtorrent)
 * [Synology DownloadStation](#downloadstation)
-* [Put.IO](#put.io)
+* [Put.IO](#putio)
 
 ## Scripts
 
