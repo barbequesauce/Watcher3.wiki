@@ -176,8 +176,11 @@ Edit `downloadstation.py`. Enter your Watcher address and api key. For `destinat
 `delay` will cause the script to wait before executing. This is neccesary because DownloadStation starts the postprocessing script before it moves the download to the download directory. This can be increased if neccesary.
 
 ## Put.IO
-*this is a placeholder*
+Put.IO can automatically alert Watcher when the download completes. This must be enabled in the Downloader settings. In order to receive Put.IO's postprocessing request, Watcher must have an external address by forwarding its port through your router, a reverse proxy, a DDNS service, or a combination of those services. This wiki will not go into detail about how to accomplish this, but [https://www.howtogeek.com/66438/how-to-easily-access-your-home-network-from-anywhere-with-ddns/](HowToGeek) has a very thorough article explaining the process. Since your API key is sent through the postprocessing request it is strongly recommended that you use https.
 
+If enabled, Watcher can download files from Put.IO to a local directory. After this download completes all Post Processing methods will be called, such as moving and renaming the download.
+
+If downloading is enabled you may choose to delete the files from your Put.IO account. Files will only be deleted if all postprocessing tasks are successful.
 
 
 ## Creating a Post-Processing request
