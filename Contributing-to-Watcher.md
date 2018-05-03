@@ -32,11 +32,11 @@ Lines may be as long as you like. Readability is more important than width.
 #### Javascript
 Indents shall be four spaces.
 
-Classes shall be formatted in Pascal case.
+Classes shall be formatted in PascalCase.
 
 Functions and methods shall be formatted in snake_case.
 
-All quotes shall be double unless required otherwise.
+All quotes shall be single unless required otherwise.
 
 There shall be no spaces between a function name and its parens and braces `my_function(a, b){`
 
@@ -47,9 +47,9 @@ Indents shall be four spaces.
 
 All nested elements shall be indented.
 
-All closing tags must be on their own line, but can be on the same line as the opening tag if appropriate.
+All closing tags must be on their own line, but can be on the same line as the opening tag if readability is not affected.
 
 Attributes should be written in the order of href, id, class, data-*
 
-Templates may be 'hidden' for javascript rendering by using a `<textarea id="my_template" class="hidden">my_template contents</textarea>` at the bottom of the document.
+Templates may be 'hidden' for javascript rendering by using a `<template id="my_template">my_template contents</template>` at the bottom of the document.
 
