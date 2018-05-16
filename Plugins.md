@@ -80,7 +80,13 @@ Each script must be placed in the appropriate directory for its calling event.
 | Snatched Release        | watcher/plugins/snatched/ |
 | Postprocessing Finished | watcher/plugins/finished/ |
 
+A plugin should be directly placed in under the folder. So if you want `Plex API Scan` from the **[watcherplugins](https://github.com/nosmokingbandit/watcherplugins)** repository, you end up with a structure like this:
+
+* `watcher/plugins/finished/Plex API Scan.conf`
+* `watcher/plugins/finished/Plex API Scan.py`
+
 Plugins may then be enabled in Settings > Plugins. Enable the plugin by checking the box next to its name. Set the order of plugin execution by dragging the handle next to the checkbox.
+
 
 ## How
 Since the plugins are executed using the same python binary you used to start Watcher, plugins must be compatible with that python version as well. There are minimal differences between python 2.7.9 and newer, so this should be of little concern.
