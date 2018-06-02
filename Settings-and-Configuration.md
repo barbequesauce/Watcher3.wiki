@@ -178,6 +178,8 @@ Filters are applied to the release's title. Releases will be ignored or scored b
 
 You may provide individual groups or single words. Groups must be expressed as words joined by ampersands: `this&is&a&group`. Single words and group must be separated by commas: `word1,this&is&a&group,word2`. All filters are case-insensitive. The order of words in word groups does not have any effect.
 
+In addition to filters applied to Quality Profiles, filters may be applied to individual movies. To apply, navigate to `/status` and open a movie's status. Click the `+` next to `Options` to open the advanced settings where you may add filters that will apply to this movie alone. This will not override the filters in the movie's Quality Profile, but rather adds to the existing filters.
+
 All examples will reference the release name `Night.of.the.Living.Dead.1968.1080P.Blu-Ray.DTS.German.ReleaseGroup`
 
 ###### Required Words
