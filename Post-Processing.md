@@ -201,11 +201,12 @@ The response from Watcher will be a JSON object with a large amount of post-proc
 
 A quick example of this in python is:
 ```
+
 import json
 import urllib
 import urllib2
 
-data = {'apikey': '123456789abcdef', 'mode': 'complete', 'guid': '123456789ABCDEFEDCBA9876543210', 'path': '/home/user/downloads/Super.Cool.Movie.2017'}
+data = {'apikey': '123456789abcdef', 'mode': 'complete', 'guid': '123456789ABCDEFEDCBA9876543210', 'parent_dir': '/home/user/downloads/Super.Cool.Movie.2017'}
 
 post_data = urllib.urlencode(data)
 
