@@ -55,4 +55,4 @@ Removes movie from the user's wanted list. Returns success or failure message.
 
 Returns the current version of Watcher.
 
-Additional documentation can be found in [watcher/core/api.py](https://github.com/nosmokingbandit/Watcher3/blob/master/core/api.py)
+Additional documentation can be found in [watcher/core/api.py](https://github.com/barbequesauce/Watcher3/blob/master/core/api.py)
