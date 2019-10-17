@@ -1,6 +1,6 @@
 Watcher supplies a simple method to run external scripts, or `plugins`, when triggered by various events.
 
-Plugins can be found and submitted in the **[watcherplugins](https://github.com/nosmokingbandit/watcherplugins)** repo.
+Plugins can be found and submitted in the **[watcherplugins](https://github.com/barbequesauce/watcherplugins)** repo.
 
 ## What
 
@@ -80,7 +80,7 @@ Each script must be placed in the appropriate directory for its calling event.
 | Snatched Release        | watcher/plugins/snatched/ |
 | Postprocessing Finished | watcher/plugins/finished/ |
 
-A plugin should be directly placed in under the folder. So if you want `Plex API Scan` from the **[watcherplugins](https://github.com/nosmokingbandit/watcherplugins)** repository, you end up with a structure like this:
+A plugin should be directly placed in under the folder. So if you want `Plex API Scan` from the **[watcherplugins](https://github.com/barbequesauce/watcherplugins)** repository, you end up with a structure like this:
 
 * `watcher/plugins/finished/Plex API Scan.conf`
 * `watcher/plugins/finished/Plex API Scan.py`
