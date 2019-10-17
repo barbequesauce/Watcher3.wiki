@@ -36,7 +36,7 @@ Classes shall be formatted in PascalCase.
 
 Functions and methods shall be formatted in snake_case.
 
-All quotes shall be single unless required otherwise.
+All quotes shall be double unless required otherwise.
 
 There shall be no spaces between a function name and its parens and braces `my_function(a, b){`
 
