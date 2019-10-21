@@ -9,6 +9,7 @@ Settings are separated into several categories as found in the `Settings` menu.
 * [Server](#server)
 * [Search](#search)
 * [Quality](#quality)
+* [Categories](#categories)
 * [Indexers](#indexers)
 * [Downloader](#downloader)
 * [Post Processing](#postprocessing)
@@ -220,6 +221,13 @@ Specificy an acceptable size-range for each release source. A release that is ou
 ### Aliases
 Synonyms to use when parsing a source from a release's title. When determining the source media for a release, Watcher references these aliases to find a match. Any match found will assign that source to the release. Submit multiple aliases separated by commas: `bluray,blu-ray,blueray`. All aliases are case-insensitve.
 
+# Categories
+
+With categories you can create different collections, with their own path (it accepts same options as [move movies](#move-movies) path in post processing). Same [move method](#move-method) set in Post processing options will be used.
+
+Each category can have own [filters](#filters), which will be append to quality filters when searching for movies releases. They work in the same way and accept same options.
+
+Movies in "Default" category will be moved to path set in post processing options, and won't have any additional filters.
 
 # Indexers
 Indexer settings provide Watcher with providers of nzbs and torrents.
